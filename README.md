@@ -20,6 +20,18 @@ O comando verifica 15 casos e encerra com erro se a aceitação ou a fita final 
 
 Use `MaquinaTuring.executa(palavra)` para obter o resultado da execução ou `aceita(palavra)` para consultar a aceitação. O caractere `_` representa o branco da fita. Consulte o [relatório do TP4](relatorio.pdf) para ver as convenções e as transições.
 
+## Limite de execução
+
+O parâmetro opcional `limite` define o máximo de transições que a máquina pode executar. Se uma transição adicional for necessária, o simulador lança `TimeoutError`. Uma entrada com símbolos fora do alfabeto é rejeitada, e uma configuração sem transição definida encerra em rejeição.
+
+```python
+from main import soma
+
+resultado = soma.executa("11+111", limite=100)
+print(resultado.aceita, resultado.fita)  # True 11111
+```
+
+
 ## Colaboração
 
 Lilian, Bruna e Geovana podem abrir uma issue por tarefa, criar uma branch e enviar um pull request para `main`. Inclua no PR a referência à issue, o que mudou e o resultado de `python main.py`. Solicite revisão de outra integrante.
