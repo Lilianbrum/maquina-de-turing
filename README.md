@@ -12,11 +12,18 @@ python main.py
 
 O comando verifica 15 casos e encerra com erro se a aceitação ou a fita final divergir do esperado.
 
-| Exemplo | Entrada | Resultado |
-| --- | --- | --- |
-| Paridade de bits | `101` | Aceita porque tem dois bits 1 |
-| Quantidades iguais | `aaabbb` | Aceita e produz `XXXYYY` na fita |
-| Soma unária | `11+111` | Aceita e produz `11111` na fita |
+## Exemplos do simulador
+
+Na saída de `python main.py`, a entrada aparece entre aspas. `True` indica aceitação e vem acompanhado do conteúdo final da fita. `False` indica rejeição. A entrada vazia aparece como `''`.
+
+| Máquina | Entrada | Aceitação | Fita exibida |
+| --- | --- | --- | --- |
+| Paridade de bits 1 | `101` | `True` | `101` |
+| Paridade de bits 1 | `1101` | `False` | — |
+| Quantidades iguais de `a` seguidos de `b` | `aaabbb` | `True` | `XXXYYY` |
+| Quantidades iguais de `a` seguidos de `b` | `abab` | `False` | — |
+| Soma unária | `11+111` | `True` | `11111` |
+| Soma unária | `1+` | `False` | — |
 
 Use `MaquinaTuring.executa(palavra)` para obter o resultado da execução ou `aceita(palavra)` para consultar a aceitação. O caractere `_` representa o branco da fita. Consulte o [relatório do TP4](relatorio.pdf) para ver as convenções e as transições.
 
