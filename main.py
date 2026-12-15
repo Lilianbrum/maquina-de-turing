@@ -89,14 +89,18 @@ soma = MaquinaTuring(
 
 EXEMPLOS = [
     ("Binarios com quantidade par de 1", par,
-     ["", "101", "1111", "1", "1101"], [1, 1, 1, 0, 0]),
+     ["", "101", "1111", "1", "1101", "0" * 32, "10" * 16,
+      "10" * 16 + "1", "102", "1_1"],
+     [1, 1, 1, 0, 0, 1, 1, 0, 0, 0]),
     ("Palavras a^n b^n, com n >= 0", igual,
-     ["", "ab", "aaabbb", "aab", "abab"], [1, 1, 1, 0, 0]),
+     ["", "ab", "aaabbb", "aab", "abab", "a" * 16 + "b" * 16,
+      "a" * 16 + "b" * 15, "abx", "ba"],
+     [1, 1, 1, 0, 0, 1, 0, 0, 0]),
     ("Soma unaria 1^m+1^n, com m e n positivos", soma,
      ["1+1", "11+111", "111+1", "1+", "1+1+1"], [1, 1, 1, 0, 0]),
 ]
-FITA_ESPERADA = [["", "101", "1111", None, None],
-                 ["", "XY", "XXXYYY", None, None],
+FITA_ESPERADA = [["", "101", "1111", None, None, "0" * 32, "10" * 16, None, None, None],
+                 ["", "XY", "XXXYYY", None, None, "X" * 16 + "Y" * 16, None, None, None],
                  ["11", "11111", "1111", None, None]]
 
 def main():
