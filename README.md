@@ -10,7 +10,7 @@ Use Python 3.10 ou superior. O projeto utiliza a biblioteca padrão.
 python main.py
 ```
 
-O comando verifica 15 casos e encerra com erro se a aceitação ou a fita final divergir do esperado.
+O comando verifica os casos de teste e encerra com erro se a aceitação ou a fita final divergir do esperado.
 
 | Exemplo | Entrada | Resultado |
 | --- | --- | --- |
