@@ -1,0 +1,14 @@
+Requisito: Python 3.10 ou superior, com a biblioteca padrão.
+
+Abra um terminal na pasta que contém main.py e execute:
+
+    python -m py_compile main.py
+    python main.py
+
+No Windows, use py -3 no lugar de python se necessário. No Linux ou macOS,
+use python3 se esse for o nome do executável. Em uma IDE, selecione o
+interpretador Python e abra e execute main.py.
+
+A execução mostra os cinco casos de cada um dos três exemplos, confere
+os resultados esperados e sinaliza divergências com erro. Consulte
+relatorio.pdf para ver as linguagens e as convenções usadas.

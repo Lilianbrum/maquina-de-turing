@@ -1,8 +1,21 @@
-# Máquina de Turing
+# Trabalhos de Teoria da Computação
+
+Cada trabalho pode ser executado de forma independente com Python 3.10 ou superior e a biblioteca padrão.
+
+| Trabalho | Código | Instruções | Relatório |
+| --- | --- | --- | --- |
+| TP1 · Autômato finito determinístico (AFD) | [main.py](tp1_afd/main.py) | [leiame.txt](tp1_afd/leiame.txt) | [PDF](tp1_afd/relatorio.pdf) |
+| TP2 · Autômato finito não determinístico (AFN) | [main.py](tp2_afn/main.py) | [leiame.txt](tp2_afn/leiame.txt) | [PDF](tp2_afn/relatorio.pdf) |
+| TP3 · Autômato de pilha determinístico (DPDA) | [main.py](tp3_dpda/main.py) | [leiame.txt](tp3_dpda/leiame.txt) | [PDF](tp3_dpda/relatorio.pdf) |
+| TP4 · Máquina de Turing (MT) | [main.py](main.py) | [leiame.txt](leiame.txt) | [PDF](relatorio.pdf) |
+
+Para compilar e executar um trabalho, abra o terminal na pasta do seu código e siga os comandos do respectivo leiame.
+
+## Máquina de Turing (TP4)
 
 Simulador de Máquina de Turing determinística em Python, desenvolvido como TP4 de Teoria da Computação. A implementação modela os estados, a fita, a posição do cabeçote e as transições.
 
-## Executar
+### Executar
 
 Use Python 3.10 ou superior. O projeto utiliza a biblioteca padrão.
 
